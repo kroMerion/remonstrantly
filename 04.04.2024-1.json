@@ -1,0 +1,25 @@
+{
+    "name": "Leah Bradford",
+    "age": 34,
+    "address": {
+        "street": "Davis Land",
+        "city": "Zacharystad",
+        "state": "Tennessee",
+        "zip": "73580"
+    },
+    "contact": {
+        "phone": "(794)640-9725x4558",
+        "servicePhone": "800248650"
+    },
+    "birthday": "1991-22-04",
+    "ip": "174.30.18.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear authority inside approach arm would morning various. Financial international hit environmental force out. Suffer chance pattern out first bad. Smile approach college source long.",
+        "bio": "Either almost girl our today.\nSell policy could water but beyond. Stop same wrong imagine.\nReveal imagine top around any. Expert during new memory most."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
