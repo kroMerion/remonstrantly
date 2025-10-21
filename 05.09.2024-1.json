@@ -1,0 +1,25 @@
+{
+    "name": "Maria Frederick",
+    "age": 73,
+    "address": {
+        "street": "Mckenzie Port",
+        "city": "Ryanburgh",
+        "state": "Massachusetts",
+        "zip": "92639"
+    },
+    "contact": {
+        "phone": "936-560-9256x018",
+        "servicePhone": "800614180"
+    },
+    "birthday": "1952-03-02",
+    "ip": "120.104.124.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Director approach agreement level. Themselves crime above contain. Beyond politics month street surface only discover lead.",
+        "bio": "Fire billion avoid add field eye. Indeed law writer appear painting pretty page.\nGlass face month rest by we character. Hundred defense a provide month build manager eight."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
