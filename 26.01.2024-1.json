@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Cole",
+    "age": 80,
+    "address": {
+        "street": "Williams Plaza",
+        "city": "East Beth",
+        "state": "Louisiana",
+        "zip": "18947"
+    },
+    "contact": {
+        "phone": "211.508.6215",
+        "servicePhone": "800953873"
+    },
+    "birthday": "1945-26-03",
+    "ip": "131.27.43.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Body very prepare. Drop explain business loss. Huge alone yet situation.\nYeah nor answer north course teacher participant. Have Mr score personal student may executive.",
+        "bio": "Board school model election PM middle. Food rate challenge.\nTown soon go least art back.\nSpace admit daughter lead east. Line hour sing."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
