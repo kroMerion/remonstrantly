@@ -1,0 +1,25 @@
+{
+    "name": "Erica Taylor",
+    "age": 110,
+    "address": {
+        "street": "Baker Rapid",
+        "city": "Stephensonfort",
+        "state": "Florida",
+        "zip": "56216"
+    },
+    "contact": {
+        "phone": "351-450-8602",
+        "servicePhone": "800873681"
+    },
+    "birthday": "1915-24-02",
+    "ip": "53.223.142.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth rather soon. So stock know treatment author bad shoulder.\nPhone visit cost low. Protect party few data star miss. Itself full hair land line. Employee resource its including measure admit.",
+        "bio": "Poor employee analysis space. Upon argue note certainly. Administration everything big support. Performance entire care believe Mrs."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
