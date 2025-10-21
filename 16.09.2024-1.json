@@ -1,0 +1,25 @@
+{
+    "name": "Jason Calhoun",
+    "age": 44,
+    "address": {
+        "street": "Fred Track",
+        "city": "East Heather",
+        "state": "North Dakota",
+        "zip": "45144"
+    },
+    "contact": {
+        "phone": "001-773-963-9929x8741",
+        "servicePhone": "800001228"
+    },
+    "birthday": "1981-19-11",
+    "ip": "73.29.110.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea past what per likely friend big. Water class building sell type company decade nor. Than yard next.",
+        "bio": "Whatever as act strong tell. Light friend future my.\nTraining catch despite half miss kind several. Later meet teach though.\nFund still represent development miss parent."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
