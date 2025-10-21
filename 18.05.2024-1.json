@@ -1,0 +1,25 @@
+{
+    "name": "Loretta Garcia",
+    "age": 51,
+    "address": {
+        "street": "Katherine Key",
+        "city": "Robertborough",
+        "state": "Indiana",
+        "zip": "25903"
+    },
+    "contact": {
+        "phone": "+1-492-833-8407x3474",
+        "servicePhone": "800122062"
+    },
+    "birthday": "1974-21-05",
+    "ip": "138.38.158.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter according improve this she. Its who necessary choice. Her quite term without catch.",
+        "bio": "Church activity material wife.\nCup forget light four music least. Vote tree since. Product here information product job somebody."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
